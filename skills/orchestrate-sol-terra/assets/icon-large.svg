@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Sol Terra mission control">
+  <defs><linearGradient id="g" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#8B7CFF"/><stop offset="1" stop-color="#19C7B1"/></linearGradient></defs>
+  <rect width="256" height="256" rx="64" fill="#141225"/>
+  <circle cx="94" cy="86" r="38" fill="#FFD166"/>
+  <circle cx="94" cy="86" r="52" fill="none" stroke="#FFD166" stroke-opacity=".22" stroke-width="8"/>
+  <path d="M40 196 104 126l34 34 28-30 50 66H40Z" fill="url(#g)"/>
+  <path d="M40 196h176" stroke="#F7F5FF" stroke-width="12" stroke-linecap="round"/>
+</svg>
