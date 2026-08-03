@@ -1,0 +1,41 @@
+{
+  "name": "sol-terra-orchestrator",
+  "version": "0.1.0",
+  "description": "Plan complex work with Sol and execute it through coordinated Terra workers.",
+  "author": {
+    "name": "He2way",
+    "url": "https://github.com/He2way"
+  },
+  "homepage": "https://github.com/He2way/sol-terra-orchestrator#readme",
+  "repository": "https://github.com/He2way/sol-terra-orchestrator",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "multi-agent",
+    "orchestration",
+    "sol",
+    "terra"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sol \u00b7 Terra \u4efb\u52a1\u6307\u6325\u53f0",
+    "shortDescription": "Sol \u89c4\u5212\u590d\u6742\u4efb\u52a1\uff0cTerra \u5e76\u884c\u6267\u884c",
+    "longDescription": "\u628a\u6a21\u7cca\u76ee\u6807\u6574\u7406\u6210\u53ef\u9a8c\u6536\u7684\u4efb\u52a1\u56fe\uff0c\u7531 Sol \u8d1f\u8d23\u67b6\u6784\u3001\u8c03\u5ea6\u548c\u7ec8\u9a8c\uff0c\u7531 Terra \u5de5\u4f5c\u8005\u6309\u6ce2\u6b21\u5e76\u884c\u6267\u884c\uff0c\u5e76\u5728 Codex \u4e2d\u6301\u7eed\u5c55\u793a\u8ba1\u5212\u3001\u8fdb\u5ea6\u3001\u98ce\u9669\u4e0e\u7ed3\u679c\u3002",
+    "developerName": "He2way",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "\u89c4\u5212\u5e76\u6267\u884c\u8fd9\u4e2a\u590d\u6742\u4efb\u52a1\uff1a",
+      "\u628a\u8fd9\u4e2a\u9879\u76ee\u62c6\u6210\u5e76\u884c\u4efb\u52a1\u5e76\u4ea4\u7ed9 Terra\uff1a",
+      "\u63a5\u7ba1\u8fd9\u4e2a\u591a\u6b65\u9aa4\u4efb\u52a1\uff0c\u6301\u7eed\u6267\u884c\u5230\u9a8c\u6536\u5b8c\u6210\uff1a"
+    ],
+    "brandColor": "#6D5EF7",
+    "websiteURL": "https://github.com/He2way/sol-terra-orchestrator",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.svg",
+    "logoDark": "./assets/logo-dark.svg"
+  }
+}
