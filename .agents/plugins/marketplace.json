@@ -1,0 +1,20 @@
+{
+  "name": "sol-terra-orchestrator",
+  "interface": {
+    "displayName": "Sol · Terra Task Console"
+  },
+  "plugins": [
+    {
+      "name": "sol-terra-orchestrator",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
